@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guowei Li | Civil Engineer</title>
+  <style>
+    :root {
+      --text: #1f2937;
+      --muted: #4b5563;
+      --light: #6b7280;
+      --border: #d1d5db;
+      --accent: #0f4c81;
+      --bg: #f8fafc;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.45;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 28px auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      background: #eef4f9;
+      padding: 34px 28px;
+      border-right: 1px solid var(--border);
+    }
+
+    .main {
+      padding: 34px 38px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 0.03em;
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      color: var(--accent);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.9rem;
+    }
+
+    .contact {
+      margin-top: 18px;
+      font-size: 0.97rem;
+      color: var(--muted);
+    }
+
+    .contact div {
+      margin-bottom: 7px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .section {
+      margin-top: 28px;
+    }
+
+    .section h2 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin: 0 0 12px 0;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .sidebar .section h2 {
+      font-size: 0.9rem;
+    }
+
+    .item {
+      margin-bottom: 18px;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .item-subtitle {
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .item-meta {
+      color: var(--light);
+      font-size: 0.95rem;
+      margin-top: 2px;
+    }
+
+    .summary {
+      margin-top: 18px;
+      font-size: 1rem;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 8px 0 0 18px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .job {
+      margin-bottom: 26px;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: baseline;
+      flex-wrap: wrap;
+    }
+
+    .job-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .job-date {
+      color: var(--light);
+      font-size: 0.95rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .job-org {
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    .job-desc {
+      margin-top: 8px;
+      color: var(--muted);
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: #fff;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .footnote {
+      margin-top: 28px;
+      color: var(--light);
+      font-size: 0.92rem;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    @media (max-width: 860px) {
+      .page {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+      .main {
+        padding: 28px 24px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .page {
+        margin: 0;
+        border: none;
+        box-shadow: none;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <aside class="sidebar">
+      <h1>Guowei Li</h1>
+      <div class="subtitle">Civil Engineer | Hydraulics &amp; Water Resources</div>
+
+      <div class="contact">
+        <div>Prince George, BC</div>
+        <div><a href="mailto:guowei.li@unbc.ca">guowei.li@unbc.ca</a></div>
+        <div><a href="https://www.linkedin.com/in/li-guowei" target="_blank" rel="noopener noreferrer">linkedin.com/in/li-guowei</a></div>
+      </div>
+
+      <section class="section">
+        <h2>Education</h2>
+        <div class="item">
+          <div class="item-title">PhD, Water Resource Engineering</div>
+          <div class="item-meta">University of Northern British Columbia</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Master’s, Land and Water Systems</div>
+          <div class="item-meta">University of British Columbia</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Bachelor of Engineering, Environmental Engineering</div>
+          <div class="item-meta">Chang’an University</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Graduate Certificate, Business</div>
+          <div class="item-meta">Simon Fraser University</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Key Skills</h2>
+        <div class="item-subtitle">Professional / Technical</div>
+        <div class="pill-list">
+          <span class="pill">Project Leadership</span>
+          <span class="pill">Stakeholder Engagement</span>
+          <span class="pill">Tech Communication</span>
+          <span class="pill">Hydrologic Modeling</span>
+          <span class="pill">Engineering Drafting</span>
+          <span class="pill">Field Adaptability</span>
+        </div>
+        <div class="item-subtitle" style="margin-top:14px;">Software / Tools</div>
+        <div class="pill-list">
+          <span class="pill">AutoCAD</span>
+          <span class="pill">Civil 3D</span>
+          <span class="pill">HEC-RAS</span>
+          <span class="pill">HEC-HMS</span>
+          <span class="pill">EPANET</span>
+          <span class="pill">QGIS</span>
+          <span class="pill">ArcGIS Pro</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Certifications</h2>
+        <div class="item">
+          <div class="item-title">Invention to Innovation</div>
+          <div class="item-meta">Beedie Executive Education, 2024</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Tech Stewardship Practice Program</div>
+          <div class="item-meta">Tech Stewardship, 2023</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Foundations of Project Management I</div>
+          <div class="item-meta">University of British Columbia, 2020</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Awards</h2>
+        <div class="item"><div class="item-title">Valedictorian</div><div class="item-meta">UNBC, 2025</div></div>
+        <div class="item"><div class="item-title">PICS Research Scholar</div><div class="item-meta">2025</div></div>
+        <div class="item"><div class="item-title">Graduate Teaching Excellence Award</div><div class="item-meta">UNBC, 2023</div></div>
+      </section>
+
+      <section class="section">
+        <h2>Volunteer</h2>
+        <div class="item">
+          <div class="item-title">Regional Representative</div>
+          <div class="item-meta">Fraser Basin Council Youth Committee, 2025–Present</div>
+        </div>
+        <div class="item">
+          <div class="item-title">Pacific Representative</div>
+          <div class="item-meta">Canadian Water Network Students and Young Professionals Committee, 2021–2022</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Languages</h2>
+        <div class="pill-list">
+          <span class="pill">English</span>
+          <span class="pill">Chinese (Mandarin)</span>
+        </div>
+      </section>
+    </aside>
+
+    <main class="main">
+      <section>
+        <div class="summary">
+          Dedicated environmental and water resources engineer with 6+ years of experience in hydrology, hydraulics, and environmental systems. Skilled in hydrologic modeling, CFD simulation, GIS analysis, and field-based data collection for complex infrastructure and watershed challenges. Proven record of delivering multi-year government-funded research projects, publishing journal papers, and leading large-scale experimental and field studies. Committed to collaborative problem solving, continuous learning, and contributing to high-performing engineering teams.
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Professional Experience</h2>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Instructor, Engineering Surveying</div>
+            <div class="job-date">April 2026</div>
+          </div>
+          <div class="job-org">University of Northern British Columbia, Prince George, BC</div>
+          <div class="job-desc">Delivered a field-intensive engineering course covering surveying principles, instrumentation, and data processing. Responsible for instruction, field supervision, and assessment.</div>
+          <ul>
+            <li>Delivered hands-on training in total stations, EDM, and GPS systems to cohorts of 20 students, improving field accuracy and data reliability in engineering surveys.</li>
+            <li>Integrated Autodesk Civil 3D workflows for surface modeling and design, enabling students to convert raw field data into engineering deliverables.</li>
+            <li>Supervised multi-day field projects under real-world conditions, ensuring compliance with safety standards and professional engineering practices.</li>
+            <li>Reduced common field data errors by 30%+ by standardizing survey workflows and implementing real-time data validation procedures during field exercises.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Postdoctoral Fellow</div>
+            <div class="job-date">Nov 2024 – Present</div>
+          </div>
+          <div class="job-org">University of Northern British Columbia, Prince George, BC</div>
+          <div class="job-desc">Led applied hydrologic and infrastructure research focused on the climate resilience of forest service roads. Responsible for field monitoring, data analysis, stakeholder coordination, and translating findings into engineering recommendations.</div>
+          <ul>
+            <li>Directed a $499K government-funded project, coordinating multi-agency collaboration and delivering technical outputs influencing infrastructure resilience planning.</li>
+            <li>Designed and implemented hydrometric monitoring systems using SonTek IQ and FlowTracker, generating high-resolution datasets to evaluate drainage performance and failure mechanisms.</li>
+            <li>Quantified sediment transport pathways across a 250 km² watershed, informing mitigation strategies that reduce environmental risk to aquatic systems.</li>
+            <li>Delivered 5 technical reports and policy-relevant recommendations to government and Indigenous partners, directly supporting evidence-based decision-making for climate-resilient infrastructure.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Graduate Research Assistant</div>
+            <div class="job-date">May 2022 – Jan 2025</div>
+          </div>
+          <div class="job-org">University of Northern British Columbia, Prince George, BC</div>
+          <div class="job-desc">Conducted large-scale experimental and numerical investigations on flow-structure-sediment interactions under ice-covered conditions, supporting infrastructure design in cold regions.</div>
+          <ul>
+            <li>Designed and executed 216 controlled flume experiments analyzing scour, turbulence, and sediment transport, improving predictive understanding of hydraulic performance under ice cover.</li>
+            <li>Applied CFD modeling (FLOW-3D) to simulate complex flow conditions, validating results against experimental datasets and enhancing model reliability.</li>
+            <li>Improved experimental efficiency by 25%+ through optimization of test procedures and data collection workflows, increasing throughput and consistency.</li>
+            <li>Processed and analyzed 8,000 velocity and turbulence data points, identifying key flow mechanisms influencing infrastructure stability under ice-covered conditions.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Engineer Intern</div>
+            <div class="job-date">Jun 2018 – Jun 2019</div>
+          </div>
+          <div class="job-org">Chang’an University, Xi’an, China</div>
+          <div class="job-desc">Joined a multidisciplinary environmental engineering team to support landfill design and contaminated site assessment projects aligned with regulatory standards.</div>
+          <ul>
+            <li>Contributed to the design of a 20-year landfill system for a 4×300 MW power plant, integrating leachate treatment, gas management, and slope stability considerations.</li>
+            <li>Conducted site assessment of chromium-contaminated groundwater, identifying pollutant pathways and supporting remediation strategy development.</li>
+            <li>Applied spatial analysis and hydrogeological interpretation to evaluate contamination extent, improving decision-making for environmental risk management.</li>
+            <li>Supported compliance with environmental regulations and design standards, ensuring engineering solutions aligned with long-term safety and sustainability requirements.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Research Assistant, Urban Water Systems</div>
+            <div class="job-date">Jun 2017 – Sep 2018</div>
+          </div>
+          <div class="job-org">Chang’an University, Xi’an, China</div>
+          <div class="job-desc">Worked on sustainable urban drainage and sponge city initiatives. Responsibilities included experimental testing, data analysis, and interdisciplinary collaboration.</div>
+          <ul>
+            <li>Evaluated hydraulic performance of water-absorbing materials under variable rainfall conditions, supporting urban flood mitigation strategies.</li>
+            <li>Analyzed experimental and simulation data to assess runoff reduction and water quality improvements, contributing to sustainable urban drainage design.</li>
+            <li>Collaborated with engineers and planners to integrate hydrologic modeling into urban infrastructure planning, enhancing scalability of green infrastructure solutions.</li>
+            <li>Optimized material selection and system design, improving drainage performance and durability under real-world urban conditions.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Professional Development</h2>
+        <div class="job-desc">Transitioning from academia to industry by applying hydrologic and environmental engineering expertise to real-world infrastructure challenges while advancing industry tools proficiency and progressing toward P.Eng licensure (EGBC).</div>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
